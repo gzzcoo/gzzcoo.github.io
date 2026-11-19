@@ -80,10 +80,8 @@ Recomiendo hacer solo las máquinas del path y ya, no hacer nada extra en sí qu
 
 Para estar realmente listo para el examen, utilicé estos recursos:
 
-* **Pro Labs (Zephyr, Dante & Offshore)**: 
-    * Recomiendo **Zephyr** para asentar Active Directory. 
-    * **Dante** está bien para practicar tunneling y acostumbrarse a un entorno con varias máquinas. 
-    * **Offshore** es más difícil que el CPTS, pero el lab es muy divertido y preparatorio.
+* **Pro Labs (Offshore)**: 
+    * **Offshore** es más difícil que el CPTS a mi parecer y hay cosas que no se tocan, pero el lab es muy divertido y preparatorio.
 * **El Track de CPTS en HTB Labs**: Haz el [CPTS Track](https://app.hackthebox.com/tracks/76). Algunas máquinas pueden parecer más difíciles que el propio examen, pero si están ahí es por algo. Lista de máquinas de CPTS Track y HTB Labs que pondría de prioridad: **TombWatcher, Administrator, Media, Trick, Heist, Snoopy, Pov, Postman**.
 * **Attacking Enterprise Networks (AEN)**: Lo traté como un simulacro de examen real. Cero walkthroughs, solo mis propias notas para probar la metodología.
 * **Playlist de CPTS de IppSec**: Me vi [esta playlist](https://www.youtube.com/playlist?list=PLidcsTyj9JXItWpbRtTg6aDEj10_F17x5). La metodología de IppSec es muy buena para estructurar cómo pensar frente a una máquina.

@@ -82,9 +82,7 @@ I highly recommend doing only the machines in the path and that's it. Don't do a
 
 Finishing the path is one thing, but being "exam-ready" is another. I spent extra time consolidating my skills with these resources:
 
-* **Pro Labs (Zephyr, Dante & Offshore)**: 
-    * I highly recommend **Zephyr** for mastering Active Directory. 
-    * **Dante** is great, but specifically to practice tunneling and get used to an environment with several machines. 
+* **Pro Labs (Offshore)**: 
     * If you want to push yourself further, **Offshore** is a must; it fits the CPTS theme perfectly and prepares you for the complexity of the exam.
 * **The CPTS Track on HTB Labs**: Do the [CPTS Track](https://app.hackthebox.com/tracks/76). Seriously. Some machines might feel harder than the actual exam, but if they are in the track, it’s for a reason. You will thank me later. If I had to make a priority list of machines from the CPTS Track and HTB Labs to focus on, it would be these: **TombWatcher, Administrator, Media, Trick, Heist, Snoopy, Pov, Postman**.
 * **Attacking Enterprise Networks (AEN) "Blind"**: I treated this module as a mock exam. No walkthroughs—just the engagement letter and my own notes. This is where you test your methodology.
