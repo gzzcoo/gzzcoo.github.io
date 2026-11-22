@@ -1,6 +1,6 @@
 ---
 title: "HTB PingPong"
-date: 2026-11-10 00:35:00 +0000
+date: 2026-11-22 00:35:00 +0000
 categories: [WriteUps, Hack The Box, Active Directory, Insane]
 tags: []
 image: /assets/img/writeups/htb-pingpong/PingPong.jpeg
