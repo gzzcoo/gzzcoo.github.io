@@ -1,0 +1,81 @@
+---
+---
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* Black and red palette for Chirpy's dark mode. */
+html[data-mode='dark'] {
+  --main-bg: #050506;
+  --sidebar-bg: #080405;
+  --topbar-bg: transparent;
+  --card-bg: #0b0a0c;
+  --card-header-bg: #0d0c0e;
+  --button-bg: #0b0b0d;
+  --main-border-color: #21191b;
+  --sidebar-border-color: #281317;
+  --btn-border-color: #302124;
+  --link-color: #d4d4d8;
+  --link-underline-color: #66666d;
+  --toc-highlight: #ff5362;
+  --tag-hover: #35171d;
+  --tag-border: #392026;
+  --search-tag-bg: #1d0d11;
+  --sidebar-hover-bg: #211014;
+  --sidebar-btn-bg: #1a0c10;
+  --sidebar-active-color: #fff3f3;
+  --avatar-border-color: #bd8b91;
+  --btn-paginator-hover-color: #281116;
+  --categories-hover-bg: #35171d;
+  --card-shadow: rgba(0, 0, 0, 0.45) 0 8px 24px 0,
+    rgba(117, 24, 36, 0.12) 0 0 0 1px;
+}
+
+html[data-mode='dark'] #sidebar {
+  background-image: radial-gradient(
+    ellipse at 35% 16%,
+    rgba(83, 18, 28, 0.2),
+    transparent 48%
+  );
+}
+
+html[data-mode='dark'] #main-wrapper {
+  background-image:
+    radial-gradient(
+      ellipse at 2% 12%,
+      rgba(83, 18, 28, 0.07),
+      transparent 34%
+    ),
+    radial-gradient(
+      ellipse at 98% 88%,
+      rgba(83, 18, 28, 0.045),
+      transparent 30%
+    );
+}
+
+html[data-mode='dark'] #sidebar .nav-link.active,
+html[data-mode='dark'] #sidebar .nav-link:hover,
+html[data-mode='dark'] .post-preview a:hover {
+  color: #f2f2f4;
+}
+
+html[data-mode='dark'] #sidebar .nav-link.active {
+  background-color: #241014;
+}
+
+html[data-mode='dark'] .post-preview,
+html[data-mode='dark'] .card {
+  border-color: #21191b;
+}
+
+html[data-mode='dark'] #panel-wrapper .panel-heading {
+  border-color: #2b1b1e;
+}
+
+html[data-mode='dark'] ::selection {
+  color: #fff;
+  background: #8f2732;
+}
