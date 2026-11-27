@@ -1040,7 +1040,7 @@ Añadiremos el `Full-Query Domain Name (FQDN)` y el `hostname` del equipo `WEB-0
 172.16.20.2 WEB-01.darkcorp.htb WEB-01
 ```
 
-Al ingresar a [http://172.16.20.2:5000](http://172.16.20.2:5000]), se nos requiere ingresar credenciales de acceso. De las credenciales obtenidas solamente nos sirven las del usuario `victor.r@drip.htb`.
+Al ingresar a [http://172.16.20.2:5000](http://172.16.20.2:5000), se nos requiere ingresar credenciales de acceso. De las credenciales obtenidas solamente nos sirven las del usuario `victor.r@drip.htb`.
 
 ![images](/assets/img/writeups/htb-darkcorp/DarkCorp_34.png)
 
