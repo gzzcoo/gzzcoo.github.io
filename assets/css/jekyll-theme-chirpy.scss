@@ -9,12 +9,12 @@
 
 /* Black and red palette for Chirpy's dark mode. */
 html:is([data-mode='dark'], [data-bs-theme='dark']) {
-  --main-bg: #111012;
+  --main-bg: #080405;
   --sidebar-bg: #080405;
   --topbar-bg: transparent;
-  --card-bg: #151315;
-  --card-header-bg: #191719;
-  --button-bg: #151315;
+  --card-bg: #0a0607;
+  --card-header-bg: #121012;
+  --button-bg: #0e0c0d;
   --main-border-color: #21191b;
   --sidebar-border-color: #281317;
   --btn-border-color: #302124;
@@ -45,14 +45,14 @@ html:is([data-mode='dark'], [data-bs-theme='dark']) #sidebar {
 html:is([data-mode='dark'], [data-bs-theme='dark']) #main-wrapper {
   background-image:
     radial-gradient(
-      ellipse at 28% 12%,
-      rgba(83, 18, 28, 0.13),
-      transparent 42%
+      ellipse at 35% 16%,
+      rgba(83, 18, 28, 0.2),
+      transparent 48%
     ),
     radial-gradient(
       ellipse at 98% 88%,
-      rgba(83, 18, 28, 0.06),
-      transparent 34%
+      rgba(83, 18, 28, 0.1),
+      transparent 38%
     );
 }
 
